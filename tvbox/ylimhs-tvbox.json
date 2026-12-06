@@ -1,34 +1,13 @@
 {
   "sites": [
     {
-      "key": "ylimhs_01_apiwujinapime",
-      "name": "wujinapi.me",
+      "key": "ylimhs_01_wwwhuangguoaila",
+      "name": "黄果短剧",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api": "https://www.huangguoai.la/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "group": "Ylimhs"
-    },
-    {
-      "key": "ylimhs_02_apiapibdzycom",
-      "name": "apibdzy.com",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "Ylimhs"
-    },
-    {
-      "key": "ylimhs_03_apiffzyapicom",
-      "name": "ffzyapi.com",
-      "type": 1,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "Ylimhs"
+      "filterable": 1
     }
   ],
   "lives": [],
