@@ -5,11 +5,17 @@
 ## 配置地址（直接填进 TVBox）
 
 ```
-https://raw.githubusercontent.com/qchengq/ylimhs-tvbox/main/tvbox/ylimhs-tvbox.json
+https://cdn.jsdelivr.net/gh/qchengq/ylimhs-tvbox@main/tvbox/ylimhs-tvbox.json
 ```
 
 TVBox：设置 → 配置地址 → 粘贴上面的地址 → 确定，回到首页刷新即可。
 影视仓：设置 → 接口 / 配置地址，同理。
+
+备用（GitHub 原生，国内多数网络直连不通）：
+
+```
+https://raw.githubusercontent.com/qchengq/ylimhs-tvbox/main/tvbox/ylimhs-tvbox.json
+```
 
 ## 目录
 
@@ -20,9 +26,9 @@ TVBox：设置 → 配置地址 → 粘贴上面的地址 → 确定，回到首
 ## 说明
 
 - 单文件模式：所有站点在一个 JSON 里，改完重传，地址不变。
-- 多仓模式：每个站点一个子文件，索引里存 raw 地址；单条源失效只影响对应子仓库。
-- 仓库必须是公开的，私有仓库的 raw 地址在电视端拉不到。
-- 刚上传后 CDN 可能有几分钟缓存，没生效就等一会儿再刷新。
+- 多仓模式：每个站点一个子文件，索引里存子仓地址；单条源失效只影响对应子仓库。
+- 仓库必须是公开的，私有仓库的镜像地址在电视端也拉不到。
+- 走 jsDelivr 时刚上传可能有缓存，软件上传后会自动清一次；没生效就等几分钟。
 
 ## 更新方式
 
